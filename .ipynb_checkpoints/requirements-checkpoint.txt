@@ -1,0 +1,12 @@
+gradio
+pandas
+numpy
+scikit-learn
+scipy
+joblib
+nltk
+contractions
+emoji
+imbalanced-learn
+matplotlib
+seaborn
